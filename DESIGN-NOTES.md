@@ -1,0 +1,3 @@
+1. Modularity: `ProductService` depends on the `ProductRepository` interface instead of a concrete implementation, keeping business logic separate from data storage.
+2. Testability: Constructor injection allows `ProductService` to receive a mock repository during testing without starting the entire Spring application.
+3. Replaceability: `InMemoryProductRepository` can be replaced with a database implementation of `ProductRepository` without changing `ProductService` or `ProductController`.
